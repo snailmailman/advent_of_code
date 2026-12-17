@@ -1,0 +1,21 @@
+# --- Advent of Code Specific -----------
+inputs/
+**/input.txt
+.env
+.aocd/
+
+# --- Python Environments & Packaging ---
+.venv/
+venv/
+env/
+
+# --- Python Bytecode & Caches ----------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- IDE & OS files --------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
